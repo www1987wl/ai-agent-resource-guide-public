@@ -1,0 +1,127 @@
+[
+  {
+    "route": "Kilo Nemotron",
+    "tasks": [
+      "extract",
+      "classify",
+      "draft"
+    ],
+    "tier": "preferred after machine probe",
+    "input": "approved public text",
+    "entry": "ai-env.cmd free-public",
+    "evidence": "Ubuntu 2026-11-21: 6/6 short synthetic checks; see README"
+  },
+  {
+    "route": "DeepSeek Flash",
+    "tasks": [
+      "extract",
+      "classify",
+      "draft",
+      "code"
+    ],
+    "tier": "metered fallback, explicit authorization",
+    "entry": "ai-env.cmd ask -Route cheap",
+    "evidence": "https://artificialanalysis.ai/providers/deepseek",
+    "pricing": "https://api-docs.deepseek.com/quick_start/pricing/"
+  },
+  {
+    "route": "Qwen2.5-Coder-0.5B Q4_K_M",
+    "tasks": [
+      "offline-label"
+    ],
+    "tier": "record only",
+    "evidence": "Ubuntu 2026-11-21: 2/5; strict JSON and extraction failed"
+  },
+  {
+    "route": "OpenCode Console",
+    "tasks": [
+      "research"
+    ],
+    "tier": "record only",
+    "evidence": "Ubuntu 2026-11-21: quota hit"
+  },
+  {
+    "sources": [
+      "https://console.groq.com/docs/rate-limits",
+      "https://console.groq.com/docs/structured-outputs",
+      "https://artificialanalysis.ai/models/gpt-oss-120b/providers/"
+    ],
+    "quota": "30 RPM, 1K RPD, 8K TPM, 200K TPD; account limits prevail",
+    "route": "Groq openai/gpt-oss-120b",
+    "tier": "候选，账号待验证",
+    "use": "支持严格 JSON Schema 的字段提取",
+    "tasks": [
+      "research"
+    ]
+  },
+  {
+    "sources": [
+      "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "https://developers.cloudflare.com/workers-ai/models/gpt-oss-120b/",
+      "https://artificialanalysis.ai/models/gpt-oss-120b"
+    ],
+    "quota": "Workers Free 每日共享 10000 Neurons",
+    "route": "Cloudflare @cf/openai/gpt-oss-120b",
+    "tier": "候选，账户待验证",
+    "use": "已有 Workers 项目的函数调用或批处理",
+    "tasks": [
+      "research"
+    ]
+  },
+  {
+    "route": "Kilo google/gemma-4-31b-it:free",
+    "source": "https://artificialanalysis.ai/models/gemma-4-31b-non-reasoning",
+    "evidence": "Windows extraction timed out at 35 seconds",
+    "tier": "仅记录",
+    "tasks": [
+      "research"
+    ]
+  },
+  {
+    "route": "Kilo liquid/lfm-3-1.7b:free",
+    "evidence": "Windows extraction returned no content at 256 output tokens",
+    "tier": "仅记录",
+    "tasks": [
+      "research"
+    ]
+  },
+  {
+    "route": "Kilo nvidia/nemotron-3.5-lightning:free",
+    "source": "https://artificialanalysis.ai/models/nemotron-3-5-lightning",
+    "evidence": "Windows extraction returned incomplete JSON at 256 output tokens",
+    "tier": "仅记录",
+    "tasks": [
+      "research"
+    ]
+  },
+  {
+    "tier": "付费观察，账户与任务未验证",
+    "use": "复杂代码任务，按验收后的总成本比较",
+    "tasks": [
+      "research"
+    ],
+    "route": "Amazon Ergo 1.0 (Bedrock)",
+    "source": "https://aws.amazon.com/products/ergo/pricing/",
+    "evaluation": "https://artificialanalysis.ai/models/amazon-ergo/"
+  },
+  {
+    "evidence": "2026-12-11 Beijing: model page advertises free access; ID absent in 474-row catalog response",
+    "source": "https://openrouter.ai/stealth/tinsel-alpha/",
+    "tasks": [
+      "research"
+    ],
+    "tier": "仅记录，官方实时目录未见该 ID",
+    "route": "OpenRouter stealth/tinsel-alpha"
+  },
+  {
+    "evaluation": "https://artificialanalysis.ai/models/minimax-m4",
+    "tasks": [
+      "research"
+    ],
+    "tier": "付费优先试用，本机未验证",
+    "plan": "https://platform.minimax.cn/docs/m-plan/intro",
+    "route": "MiniMax-M4",
+    "pricing": "https://platform.minimax.cn/docs/pricing/overview",
+    "use": "多步终端编码、跨文件修复"
+  }
+]

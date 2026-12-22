@@ -1,0 +1,54 @@
+{
+  "last_full_review": "2026-12-22",
+  "next_full_review": "2027-03-22",
+  "last_weekly_check_utc": "2026-12-22T08:50:18Z",
+  "sources": [
+    {
+      "repo": "wmpeng/codingplan",
+      "sha": "a1b7caecff6aef3a0765b4a5d67a78eaa5284243",
+      "commit_utc": "2026-12-20T10:31:55Z"
+    },
+    {
+      "repo": "mahonzhan/awesome-coding-plan",
+      "sha": "32dc030550d7f09a83629340fffc9c443e0d04df",
+      "commit_utc": "2026-12-18T04:00:07Z"
+    },
+    {
+      "repo": "supercli-site/awesome-coding-plan",
+      "sha": "cf6b2c6f96dc84f5e844926f580309df1f62a442",
+      "commit_utc": "2026-12-22T07:34:18Z"
+    },
+    {
+      "repo": "zzsting88/relayAPI",
+      "sha": "74a3db4e728dbe42a6ba05f9159f29ccb664e84c",
+      "commit_utc": "2026-12-09T10:59:26Z"
+    },
+    {
+      "repo": "getcheap-dev/get-cheap-gpt",
+      "sha": "13bcc454228c097d0bdf7aff902ad5565b9d906a",
+      "commit_utc": "2026-12-21T21:42:32Z"
+    },
+    {
+      "repo": "getcheap-dev/get-cheap-claude",
+      "sha": "eac536934e3f33b7ae45b8e8cbb2d8633682eaee",
+      "commit_utc": "2026-12-21T21:44:42Z"
+    },
+    {
+      "repo": "canarybyte/veridrop",
+      "sha": "755ec2c8405015a22e3cf03693fb753528e2d382",
+      "commit_utc": "2026-12-17T01:45:15Z"
+    },
+    {
+      "repo": "hvoyai/awesome-ai-api",
+      "sha": "34c7c40c38778906eacf8c9cdea3bd90c2d010a9",
+      "commit_utc": "2026-12-22T07:36:23Z"
+    }
+  ],
+  "relay_discovery": {
+    "method": "Weekly changes and specific new-site evidence only; full discovery quarterly",
+    "changes_feed": "https://compute.sinanlab.com/changes.json",
+    "weekly_rank": "https://compute.sinanlab.com/rank",
+    "new_sites_data": "https://compute.sinanlab.com/data_v2.json",
+    "source_guide": "SOURCE_ORIGINS.md"
+  }
+}

@@ -1,0 +1,103 @@
+[
+  {
+    "route": "Elicit Systematic Reviews",
+    "tasks": ["academic-review"],
+    "rank": 1,
+    "status": "候选，已查文档与独立研究",
+    "reviewed_on": "2026-12-11",
+    "entry": "https://elicit.com/",
+    "access": "托管网页；系统综述功能和用量以官方套餐页为准",
+    "use": "按预设标准检索和筛选文献，从全文提取证据，生成带原文引文的综述草稿。",
+    "evidence": "独立研究比较了20项随机对照试验的提取结果。研究设计等字段可辅助提取，干预效果等字段经常只部分等同于人工结果。",
+    "acceptance": "保留检索式、数据库和筛选理由，用已知纳入文献检查漏检，逐条核对关键结论的 DOI、原文位置及效应量。",
+    "sources": {
+      "workflow": "https://support.elicit.com/en/articles/14759154-systematic-reviews-in-elicit",
+      "independent_evaluation": "https://pubmed.ncbi.nlm.nih.gov/41019842/",
+      "plans": "https://elicit.com/pricing"
+    }
+  },
+  {
+    "route": "PaperQA2",
+    "tasks": ["academic-review"],
+    "rank": 2,
+    "status": "候选，已查代码与项目论文",
+    "reviewed_on": "2026-12-11",
+    "entry": "https://github.com/Future-House/paper-qa",
+    "access": "开源，可在本机编排；需要可访问的 PDF 及模型配置，费用和外发范围随配置而定",
+    "use": "对已收集的论文全文做可引用的问答、证据综合和综述草稿。",
+    "evidence": "项目论文提供 LitQA2 与文献综合实验。当前仓库的效果取决于全文来源和模型配置。",
+    "acceptance": "核对引文是否真的支持答案，记录无全文或解析失败的论文；系统性筛选使用独立的纳排记录。",
+    "sources": {
+      "project": "https://github.com/Future-House/paper-qa",
+      "project_benchmark": "https://arxiv.org/abs/2409.13740"
+    }
+  },
+  {
+    "route": "Patsnap Eureka IP",
+    "tasks": ["patent-research"],
+    "rank": 1,
+    "status": "候选，已查产品文档与厂商评测材料",
+    "reviewed_on": "2026-12-11",
+    "entry": "https://eureka.patsnap.com/",
+    "access": "托管服务；模块、地区、价格及保密条款上线前按账号核对",
+    "use": "语义检索和现有技术比较，分析权利要求要素，辅助起草说明书与权利要求并导出复核。",
+    "evidence": "官方文档展示检索、对比、草拟和检查流程。厂商在 Hugging Face 提供新颖性检索、权利要求对照和撰写评测数据；待补独立同题实测。",
+    "acceptance": "用官方数据库复核公开号、日期、同族和目标辖区；每个权利要求要素附原文段落或图号。新颖性结论与提交稿交专利专业人员复核；未公开技术按项目保密要求处理。",
+    "sources": {
+      "workflow": "https://eureka.patsnap.com/docs/en/ip/ip-drafting/overview/",
+      "vendor_benchmarks": "https://huggingface.co/PatSnap",
+      "official_cross_check": "https://www.epo.org/en/searching-for-patents/technical/espacenet"
+    }
+  },
+  {
+    "route": "PQAI",
+    "tasks": ["patent-research"],
+    "rank": 2,
+    "status": "候选，已查代码与维护方说明",
+    "reviewed_on": "2026-12-11",
+    "entry": "https://github.com/pqaidevteam/pqai",
+    "access": "MIT 开源检索组件；托管入口及本机索引覆盖待实测",
+    "use": "用技术描述做现有技术初筛和相似文献查找；需要撰写申请文件时优先看 Patsnap 候选。",
+    "evidence": "代码库和 Unified Patents 说明均覆盖自然语言现有技术检索。召回率和地区覆盖待用目标专利族检验。",
+    "acceptance": "用已知相关专利测召回，补做同义词和 IPC/CPC 查询，用官方数据库核对专利族、权利要求和日期。",
+    "sources": {
+      "project": "https://github.com/pqaidevteam/pqai",
+      "maintainer_notes": "https://support.unifiedpatents.com/hc/en-us/articles/1500009809681-PQAI-is-an-open-source-prior-art-search-system-that-uses-AI-trained-on-patent-data",
+      "official_cross_check": "https://www.epo.org/en/searching-for-patents/technical/espacenet"
+    }
+  },
+  {
+    "route": "GPT Researcher",
+    "tasks": ["business-research"],
+    "rank": 1,
+    "status": "候选，已查代码与独立评测",
+    "reviewed_on": "2026-12-11",
+    "entry": "https://github.com/assafelovic/gpt-researcher",
+    "access": "Apache-2.0，可自部署并通过 MCP 接入；搜索与模型按配置计费",
+    "use": "拆解行业与竞品问题，从公开来源生成带引文的调研报告，为可重复的市场估算与尽调提供证据底稿。",
+    "evidence": "DeepResearchGym 论文对 GPT Researcher 做过引用质量比较；成绩与搜索配置有关，市场规模推算和商业策略仍需逐项验收。",
+    "acceptance": "关键事实对应原始公告、财报或统计；市场规模附地区、年份、单位、公式及假设；策略列出证据、反证和未知项。",
+    "sources": {
+      "project": "https://github.com/assafelovic/gpt-researcher",
+      "integration": "https://docs.gptr.dev/docs/gpt-researcher/mcp-server/getting-started",
+      "independent_evaluation": "https://www.cs.cmu.edu/~callan/Projects/P2P/Papers/ictir26-Jo%C3%A3o_Coelho.pdf"
+    }
+  },
+  {
+    "route": "Perplexity Deep Research",
+    "tasks": ["business-research"],
+    "rank": 2,
+    "status": "候选，已查产品文档与历史独立评测",
+    "reviewed_on": "2026-12-11",
+    "entry": "https://www.perplexity.ai/",
+    "access": "托管网页；研究模式和数据访问按账号与套餐核对",
+    "use": "快速摸排行业与竞品，寻找尽调线索及可点击的原始证据。",
+    "evidence": "官方文档描述多轮搜索与引用报告。DeepResearch Bench 论文收录历史版本，当前产品效果需同题复核。",
+    "acceptance": "打开并复核关键引文，标明统计口径与日期，复算市场规模；决策建议须注明假设与证据缺口。",
+    "sources": {
+      "product": "https://www.perplexity.ai/en-GB/hub/products/deep-research",
+      "plans": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+      "independent_evaluation": "https://arxiv.org/abs/2506.11763"
+    }
+  }
+]

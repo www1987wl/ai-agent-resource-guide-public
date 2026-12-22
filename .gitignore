@@ -1,0 +1,7 @@
+feedback.jsonl
+.ai/ops.jsonl
+.secrets/
+.env
+.env.*
+logs/
+transcripts/
